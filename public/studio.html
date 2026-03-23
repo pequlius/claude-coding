@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>studio — 100 prompts</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav-title" href="/">100 prompts</a>
+  <div class="nav-links">
+    <a href="/gallery">gallery</a>
+  </div>
+</nav>
+
+<!-- Save-this-link banner (shown only on first load) -->
+<div class="save-banner" id="save-banner">
+  <span>
+    <strong>save this page's URL</strong> — it is your session.
+    this tool has no accounts. if you lose the link, you lose your work.
+  </span>
+  <button class="save-banner-close" id="save-banner-close" title="dismiss">×</button>
+</div>
+
+<div class="studio-layout">
+
+  <!-- Left sidebar -->
+  <aside class="studio-sidebar">
+
+    <div class="studio-sidebar-section">
+      <span class="sidebar-label">progress</span>
+      <div class="progress-wrap">
+        <div class="progress-label" id="progress-label">prompt 0 / 100</div>
+        <div class="progress-bar-track">
+          <div class="progress-bar-fill" id="progress-fill"></div>
+        </div>
+      </div>
+      <div class="ready-msg" id="ready-msg">your animation is ready to publish.</div>
+    </div>
+
+    <div class="studio-sidebar-section">
+      <span class="sidebar-label">publish</span>
+      <button class="publish-btn" id="btn-publish" disabled>publish</button>
+    </div>
+
+    <div class="studio-sidebar-section">
+      <span class="sidebar-label">history</span>
+      <div class="history-list" id="history-list">
+        <div class="empty" style="padding:0.5rem 0; font-size:0.85em;">no prompts yet.</div>
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- Main area -->
+  <main class="studio-main">
+
+    <!-- Canvas / iframe area -->
+    <div class="canvas-area">
+      <div class="preview-banner" id="preview-banner">
+        <span id="preview-banner-text">viewing prompt —</span>
+        <button id="btn-return-live" style="font-size:0.85em;">return to live</button>
+      </div>
+      <iframe
+        id="sandbox"
+        sandbox="allow-scripts"
+        srcdoc=""
+        title="animation preview"
+      ></iframe>
+    </div>
+
+    <!-- Prompt input area -->
+    <div class="prompt-area">
+      <textarea
+        id="prompt-input"
+        placeholder="describe what you want to change..."
+        rows="3"
+      ></textarea>
+      <div class="prompt-area-actions">
+        <button id="btn-submit" class="primary">submit prompt</button>
+        <div class="status-msg" id="submit-status"></div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- Publish modal -->
+<div class="modal-backdrop" id="modal-backdrop">
+  <div class="modal">
+    <h2>publish this animation</h2>
+    <div class="modal-field">
+      <label for="pub-name">name (required)</label>
+      <input type="text" id="pub-name" placeholder="give your animation a name">
+    </div>
+    <div class="modal-field">
+      <label for="pub-author">your name (optional)</label>
+      <input type="text" id="pub-author" placeholder="anonymous">
+    </div>
+    <p class="modal-warning">once published, this animation cannot be changed.</p>
+    <div class="modal-actions">
+      <button id="btn-publish-confirm" class="primary">publish</button>
+      <button id="btn-publish-cancel">cancel</button>
+    </div>
+    <div class="status-msg" id="modal-status"></div>
+  </div>
+</div>
+
+<script type="module" src="/js/studio.js"></script>
+</body>
+</html>

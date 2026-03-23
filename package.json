@@ -1,0 +1,17 @@
+{
+  "name": "100prompts",
+  "version": "1.0.0",
+  "description": "A provotype for deliberate AI-assisted animation craftsmanship",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.54.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "postgres": "^3.4.4",
+    "uuid": "^11.0.5"
+  }
+}

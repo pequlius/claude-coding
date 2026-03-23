@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>100 prompts</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a class="nav-title" href="/">100 prompts</a>
+  <div class="nav-links">
+    <a href="/gallery">gallery</a>
+  </div>
+</nav>
+
+<div class="landing">
+  <h1 class="landing-title">100 prompts</h1>
+  <p class="landing-tagline">
+    A tool for deliberate animation.<br>
+    You must submit at least 100 prompts before you may publish your work.
+  </p>
+
+  <div class="landing-start">
+    <button id="btn-start" class="primary">start a new animation</button>
+    <div class="status-msg" id="start-status"></div>
+  </div>
+
+  <hr>
+
+  <div id="recent-section">
+    <p class="muted" style="margin-bottom:1rem; font-size:0.9em; letter-spacing:0.04em; text-transform:uppercase;">recently published</p>
+    <ul class="recent-list" id="recent-list">
+      <li class="empty">loading...</li>
+    </ul>
+    <div style="margin-top:1rem;">
+      <a href="/gallery">view all →</a>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="/js/index.js"></script>
+</body>
+</html>
